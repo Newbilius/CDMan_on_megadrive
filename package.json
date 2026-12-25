@@ -1,0 +1,10 @@
+{
+  "name": "cdman-recovery",
+  "private": true,
+  "scripts": {
+    "translate": "node translate.cjs"
+  },
+  "dependencies": {
+    "iced-x86": "1.21.0"
+  }
+}

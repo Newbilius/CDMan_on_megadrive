@@ -1,0 +1,10 @@
+/md/out/
+/md/res/*.png
+/md/res/world1/*.png
+/md/res/world2/*.png
+/md/res/world3/*.png
+/node_modules
+/*.CDM
+/*.EXE
+/*.inc
+/CDMan.bin
